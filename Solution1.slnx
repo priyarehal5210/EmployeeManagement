@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmployeeApi/EmployeeApi.csproj" />
+  <Project Path="EmployeeApplication/EmployeeApplication.csproj" />
+  <Project Path="EmployeeDomain/EmployeeDomain.csproj" />
+  <Project Path="EmployeeInfrastructure/EmployeeInfrastructure.csproj" />
+</Solution>
